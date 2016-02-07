@@ -1,1 +1,1 @@
-xy
+* Based on latest Samsung Open Source from XXU1EOI5
