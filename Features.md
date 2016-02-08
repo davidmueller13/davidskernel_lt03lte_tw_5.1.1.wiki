@@ -2,7 +2,7 @@
 * Compiled with UBERTC 4.9 Toolchain with Cortex-a15 and -graphite
 * XZ Compression (Kernel +  Ramdisk)
 * Governors: elementalx
-* I/O Scheduler: BFQ
+* I/O Scheduler: BFQ, TRIPNDROID, FIFO, SIO, ZEN, VR, optimized DEADLINE (default)
 * AutoSMP Hotplug (MPDecision disabled)
 * Andreno Idler
 * simple_ondemand gpu gov fixed
