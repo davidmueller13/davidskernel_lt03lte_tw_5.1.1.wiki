@@ -3,7 +3,7 @@
 * XZ Compression (Kernel +  Ramdisk)
 * Governors: elementalx
 * I/O Scheduler: BFQ, TRIPNDROID, FIFO, SIO, ZEN, VR, optimized DEADLINE (default)
-* AutoSMP Hotplug (MPDecision disabled)
+* Hotplugs: AutoSMP (default), Intelliplug, MPDecision disabled
 * Andreno Idler
 * simple_ondemand gpu gov fixed
 * KCAL - Advanced color control for Qualcomm
