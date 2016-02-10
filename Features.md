@@ -9,7 +9,7 @@
 * KCAL - Advanced color control for Qualcomm
 * KSM
 * CRC disabled
-* FSync
+* Dynamic FSync
 * Power Suspend Driver
 * Advanced TCP: bic (default), reno, cubic, westwood, highspeed, hybla, htcp, vegas, veno, scalable, lp, yeah, illinois
 * Sound Control
