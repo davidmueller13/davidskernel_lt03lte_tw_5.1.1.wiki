@@ -1,9 +1,9 @@
 * Based on latest Samsung Open Source from XXU1EOI5
 * Compiled with UBERTC 4.9 Toolchain with Cortex-a15 and -graphite
 * XZ Compression (Kernel +  Ramdisk)
-* Governors: elementalx
+* Governors: Nightmare, Impulse, Smartwax EPS
 * I/O Scheduler: BFQ, TRIPNDROID, FIFO, SIO, ZEN, VR, optimized DEADLINE (default)
-* Hotplugs: AutoSMP (default), Intelliplug, MPDecision disabled
+* Hotplugs: AutoSMP (default), Intelliplug, MSM Hotplug, MPDecision disabled
 * Andreno Idler
 * simple_ondemand gpu gov fixed
 * KCAL - Advanced color control for Qualcomm
